@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bai tap 8</title>
+
+    <style>
+        #main-header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 32px;
+        }
+
+        /* ===== Nav ===== */
+        nav {
+            background-color: #D4AF37;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+            margin: 0 10px;
+            padding: 8px 15px;
+        }
+
+        /* ===== Pseudo-class ===== */
+        nav a:hover {
+            background-color: #87CEEB;
+            color: black;
+        }
+
+        /* ===== Class Selector ===== */
+        .content {
+            padding: 20px;
+        }
+
+        /* ===== Descendant Selector ===== */
+        main p {
+            color: #0000EE;
+        }
+
+        /* ===== Adjacent Selector ===== */
+        h2 + p {
+            font-style: italic;
+        }
+
+        /* ===== Attribute Selector ===== */
+        a[href*="https://rikkei.edu.vn/"] {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        CSS Selectors Example
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="https://rikkei.edu.vn/">Example</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="content">
+        <section>
+            <article>
+                <h2>Introduction</h2>
+                <p>Welcome to the world of CSS selectors!</p>
+            </article>
+        </section>
+
+        <section>
+            <article>
+                <h2>About Us</h2>
+                <p>Here we will learn how to apply CSS selectors effectively.</p>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 CSS Selectors Example
+    </footer>
+
+</body>
+</html>

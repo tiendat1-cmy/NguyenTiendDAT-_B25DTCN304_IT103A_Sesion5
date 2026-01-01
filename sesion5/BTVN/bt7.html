@@ -1,0 +1,180 @@
+ <!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: hsl(0, 0%, 96%);
+            padding: 20px;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        /* Mỗi card có màu nền khác nhau dùng RGB và HSL */
+        article {
+            border: 3px solid rgb(231, 76, 60);
+            border-radius: 15px;
+            width: 350px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        article:nth-child(1) {
+            background-color: rgb(255, 240, 245);
+        }
+
+        article:nth-child(2) {
+            background-color: hsl(210, 80%, 95%);
+        }
+
+        article:nth-child(3) {
+            background-color: hsl(30, 100%, 97%);
+        }
+
+        /* Adjacent selector: Khoảng cách giữa các card liên tiếp */
+        article + article {
+            margin-left: 10px;
+        }
+
+        /* Attribute selector: Làm nổi bật sản phẩm đang sale */
+        article[data-sale="true"] {
+            border: 4px solid rgb(255, 0, 0);
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+            position: relative;
+        }
+
+        article[data-sale="true"]::after {
+            content: "SALE!";
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            background-color: rgb(255, 0, 0);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        figure {
+            width: 100%;
+            height: 250px;
+            background-color: hsl(0, 0%, 90%);
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        img {
+            max-width: 100%;
+            max-height: 100%;
+            border-radius: 10px;
+        }
+
+        figcaption {
+            font-size: 18px;
+            color: rgb(102, 102, 102);
+        }
+
+        /* Text & Font properties cho h2 */
+        h2 {
+            color: hsl(207, 61%, 43%);
+            font-size: 28px;
+            font-weight: bold;
+            font-family: 'Georgia', serif;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Descendant selector: Chỉ style giá trong card */
+        article p {
+            font-size: 22px;
+            color: rgb(51, 51, 51);
+            font-weight: 600;
+            font-family: 'Courier New', monospace;
+            margin-bottom: 20px;
+            text-decoration: underline;
+        }
+
+        /* Nút Mua ngay */
+        button {
+            background-color: hsl(204, 70%, 53%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+            position: relative;
+            padding-left: 50px;
+        }
+
+        /* Pseudo-element ::before để thêm icon */
+        button::before {
+            content: "🛒";
+            position: absolute;
+            left: 15px;
+            font-size: 20px;
+        }
+
+        /* Pseudo-class :hover để đổi màu khi hover */
+        button:hover {
+            background-color: hsl(207, 61%, 43%);
+            transform: scale(1.05);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <!-- Sản phẩm 1 - Không sale -->
+        <article>
+            <figure>
+                <figcaption>[Hình ảnh sản phẩm]</figcaption>
+            </figure>
+            <h2>Sản phẩm 1</h2>
+            <p>Giá: 500.000đ</p>
+            <button>Mua ngay</button>
+        </article>
+
+        <!-- Sản phẩm 2 - Đang sale -->
+        <article data-sale="true">
+            <figure>
+                <figcaption>[Hình ảnh sản phẩm]</figcaption>
+            </figure>
+            <h2>Sản phẩm 2</h2>
+            <p>Giá: 350.000đ</p>
+            <button>Mua ngay</button>
+        </article>
+
+        <!-- Sản phẩm 3 - Không sale -->
+        <article>
+            <figure>
+                <figcaption>[Hình ảnh sản phẩm]</figcaption>
+            </figure>
+            <h2>Sản phẩm 3</h2>
+            <p>Giá: 800.000đ</p>
+            <button>Mua ngay</button>
+        </article>
+    </main>
+</body>
+</html>

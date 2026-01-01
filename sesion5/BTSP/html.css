@@ -1,0 +1,25 @@
+     
+     .Tong{
+        font-family: 'Times New Roman', Times, serif;
+     }
+     .hi{
+            background-color: blue;
+            color: white;
+            text-align: center;
+        }
+        h2{
+            color:rgb(127, 219, 255);
+        }
+        ul{
+            list-style: none;
+        }
+        li :hover{
+            color: blue;
+        }
+        footer{
+            background-color: blue;
+            font-size: 40px;
+            text-align: center;
+            text-transform: uppercase;
+            color:white;
+        }
